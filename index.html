@@ -61,7 +61,7 @@
         <div class="info-group"><span class="label">Nombre</span><span class="value-large">DAVID ANDRES BAROS MEDINA</span></div>
         <div class="info-group"><span class="label">Carrera / Certificación /<br>Especialidad</span><span class="value-large"><br>TÉCNICO EN INSTALACIONES ELÉCTRICAS DE BAJA TENSION</span></div>
         <div class="info-group" style="margin-top: 40px;"><span class="label">Institución</span><div class="institution-title"><br>LICEO A-9 HERNAN OLGUIN</div></div>
-        <div class="info-group"><span class="label">Fecha de inicio licencia en la clase</span><div class="date-value">29/11/2001</div></div>
+        <div class="info-group"><span class="label">Fecha de inicio licencia en la clase</span><div class="date-value">29/11/2024</div></div>
         <div class="info-group"><span class="label">Fecha última actualización</span><div class="date-value">11/11/2026</div></div>
 
         <!-- DIV DONDE SE MUESTRA LA FECHA ACTUAL EN PANTALLA -->
@@ -111,9 +111,9 @@
 
             try {
                 // Cargar el PDF original con el nombre correcto
-                const urlPDF = 'SecDavid.pdf'; 
+                const urlPDF = 'SecDavidBaros.pdf'; 
                 const respuesta = await fetch(urlPDF);
-                if (!respuesta.ok) throw new Error("No se pudo encontrar el archivo SecDavid.pdf");
+                if (!respuesta.ok) throw new Error("No se pudo encontrar el archivo SecDavidBaros.pdf");
                 const pdfBytesOriginales = await respuesta.arrayBuffer();
                 
                 // Iniciar la modificación del PDF
@@ -150,7 +150,7 @@
                 const blob = new Blob([pdfModificado], { type: 'application/pdf' });
                 const linkDescarga = document.createElement('a');
                 linkDescarga.href = URL.createObjectURL(blob);
-                linkDescarga.download = 'SecDavid.pdf'; 
+                linkDescarga.download = 'SecDavidBaros.pdf'; 
                 
                 document.body.appendChild(linkDescarga);
                 linkDescarga.click();
@@ -159,7 +159,7 @@
 
             } catch (error) {
                 console.error("Error procesando el PDF:", error);
-                alert("Hubo un error al generar el PDF. Verifica que estás en un servidor web y que el archivo SecDavid.pdf existe en la misma carpeta.");
+                alert("Hubo un error al generar el PDF. Verifica que estás en un servidor web y que el archivo SecDavidBaros.pdf existe en la misma carpeta.");
             } finally {
                 btn.innerText = "Descargar Certificado (PDF)";
                 btn.disabled = false;
